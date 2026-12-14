@@ -1,5 +1,5 @@
 # Ex.06 Design of a Standard Calculator
-## Date:
+## Date:1/12/2026
 
 ## AIM:
 To design a web application for a standard calculator with minimum five operations using JavaScript.
@@ -35,7 +35,6 @@ calc.html
         <link href="calc.css" rel="stylesheet">
     </head>
     <body>
-        <h1>Sheik Mohaideen (26018610)</h1>
         <div class="lion">
             <input type="text" id="t1" disabled>
             <br></br>
