@@ -31,8 +31,8 @@ calc.html
 <html>
     <head>
         <title> Calculator </title>
-        <script src="calculator.js"></script>
-        <link href="calculator.css" rel="stylesheet">
+        <script src="calc.js"></script>
+        <link href="calc.css" rel="stylesheet">
     </head>
     <body>
         <h1>Sheik Mohaideen (26018610)</h1>
